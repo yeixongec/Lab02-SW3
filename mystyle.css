@@ -1,0 +1,105 @@
+/*
+    Dividir la caja del titulo en dos columnas horizaontales.
+*/
+.caja-titulo
+{
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+/*
+    Tamaño para la imagen principal (en pixeles)
+*/
+.logo-twitter
+{
+    width: 90px;
+    height: 90px;
+}
+
+/*
+    Centrar el lego principal
+*/
+.caja-titulo-logo
+{
+    text-align: center;
+}
+
+/*
+    Cambiar el color del titulo principal
+*/
+.caja-titulo-texto
+{
+    color: #2f4a92;
+}
+/*
+    Definir que la caja grande, la cual contiene otras cajas dentro, 
+    tenga una división en grilla y dividada en tres columnas.
+*/
+#caja-contenido
+{
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    gap: 10px;
+}
+/*
+    Se define el borde, la alineación del texto, el padding y el color 
+    de dos cajas usando selector por agrupación
+*/
+.caja-contenido-java, .caja-contenido-swift
+{
+    border-radius: 30px;
+    text-align: center;
+    padding: 20px 40px 20px 40px;
+    background-color: #a0c013;
+    border: 2px solid #000;
+}
+.caja-contenido-golang, .caja-contenido-typescript
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 30px;
+    text-align: right;
+    padding: 20px 20px 20px 0;
+    background-color: #2f4a92;
+    color: #fae0e0;
+    border: 2px solid #000;
+}
+.caja-contenido-cpp, .caja-contenido-js
+{
+    border-radius: 30px;
+    text-align: left;
+    padding: 20px 0 60px 20px;
+    background-color: hsl(315, 51%, 47%);
+    border: 2px solid #000;
+}
+/*
+    Define el estilo de la de descripcion
+*/
+.footer
+{
+    padding: 40px 2px 10px 80px;
+    background: #939bbd;
+    border-radius: 20px;
+}
+
+/*
+    Alineación del titulo.
+*/
+.footer-titulo
+{
+    text-align: center;
+}
+/*
+    Se define el tamaño de las imagenes dentro de la caja principal
+*/
+.imagen
+{
+    width: 120px;
+    height: 120px;
+}
+/*
+    Se le agregar borde solo a la imagen de typescript
+*/
+.imagen-ts
+{
+    border-radius: 30%;
+}
